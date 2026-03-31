@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rentals</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        *{
+            padding:0;
+            margin:0;
+            box-sizing: border-box;
+        }
+        
+        body{
+            background-color: black;
+        }
+        .container,ul{
+            display: flex;
+           
+            align-items: center;
+            justify-content:space-around;
+            gap:3em;
+            padding: 10px 1em;
+            padding-left:10em;
+            color:white;
+            background-color: black;
+        }
+        li{
+            position: relative;
+            list-style:none;
+        }
+        .container,a{
+            color: white;
+            text-decoration: none;
+        }
+         .container li::before{
+           position:absolute;
+           left: 0;
+           top:0;
+           content: '';
+           width:0%;
+           height: 0;
+           transition: 1s linear;
+           background-color: gold;
+        }
+        .container li:hover::after{
+            background-color: gold;
+            width: 100%;
+            border-bottom: solid 1px gold;
+            border-radius: 1em;
+            
+        }
+        .container h1{
+            color: white;
+            margin-left: -8em;
+            font-family:'Cinzel',sans-serif;
+        }
+        .container1{
+                background-image: url(../01img.jpg);
+                background-repeat: no-repeat;
+                background-position:center;
+                background-size: cover;
+                width: 50em;
+                height: 30em;
+                margin-left: 25em;
+                margin-top:5em;
+                border-radius: 1.5em;
+                
+        }
+        .container1 h1 {
+            color:rgb(255, 255, 255);
+            margin-left: 0.1em;
+            font-size: 5em;
+            font-family:sans-serif;
+        }
+        .container1 h3{
+            color: white;
+            margin-left: 5em;
+        }
+        .container1 #btn{
+             text-decoration: none;
+            color: white;
+            font-size: 2em;
+            margin-left: 5em;
+            padding: 1em 1em;
+            background-color: black;
+            border: solid 0.1em gray;
+            border-radius: 1em;
+             font-family:'Cinzel',sans-serif;
+        }
+        .container1 #h11{
+            margin-bottom: 2em;
+        }
+        .container1:focus{
+            background-color: gray;
+        }
+        .container1:hover{
+            background-color: gray;
+        }
+        .container1 #btn:hover{
+            color: black;
+            background-color: gold;
+            rotate:180deg;
+        }
+        .container1 h1::first-letter{
+            color: gold;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CAR RENTAL SERVICES</h1>
+        <ul class="menu">
+            <a href=""><li>HOME</li></a>
+            <a href=""><li>SERVICES</li></a>
+            <a href=""><li>RENTALS</li></a>
+            <a href=""><li>ABOUT</li></a>
+        </ul>
+    </div>
+    <div class="container1">
+        <div class="content">
+            <h1>BOOK</h1>
+            <h1 id="h11">YOURE RIDE</h1>
+            <a href="#!" id="btn">Book Now</a>
+        </div>
+    </div>
+</body>
+</html>
